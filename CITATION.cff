@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "MedAgent-FM: open audit pipeline for explainable, self-deferring chest radiograph classification"
+type: software
+authors:
+  - family-names: "Kiani Kalejahi"
+    given-names: "Behnam"
+    affiliation: "School of Engineering, Central Asian University, Tashkent, Uzbekistan; Faculty of Data Science and Information Technology, INTI International University, Nilai, Malaysia"
+  - family-names: "Nakkas"
+    given-names: "Haythem"
+    affiliation: "Department of Management Information Systems, College of Business Administration, Prince Mohammad Bin Fahd University, Al Khobar, Saudi Arabia"
+  - family-names: "Khan"
+    given-names: "Sajid"
+    affiliation: "School of Engineering, Central Asian University, Tashkent, Uzbekistan"
+  - family-names: "Rajabi"
+    given-names: "Mohammad Javad"
+    affiliation: "Faculty of Data Science and Information Technology, INTI International University, Nilai, Malaysia"
+repository-code: "https://github.com/b-kiani/MedAgent"
+license: MIT
+date-released: "2026-12-15"
+keywords:
+  - chest radiography
+  - external validation
+  - explainable AI
+  - selective prediction
+  - foundation models

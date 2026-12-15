@@ -1,0 +1,34 @@
+source,doi,method,backbone,pretraining,input_px,extra_inputs,mean_auc_14,n_runs,location_in_paper,read,origin,setting
+Wang 2017,10.48550/arXiv.1705.02315,Weakly-supervised CNN (ChestX-ray8 baseline),ResNet-50,ImageNet,1024.0,none,0.745,1,arXiv v5 Table 17 (mean of 14 per-class AUCs),full text,published,fine-tuned
+Yao 2018,10.48550/arXiv.1803.07703,Multi-resolution weakly supervised model,ResNet+DenseNet blocks,not stated,512.0,none,0.761,1,Table 3,full text,published,fine-tuned
+Gündel 2019,10.1007/978-3-030-13469-3_88,Location-aware DenseNet (DNet),DenseNet-121,ImageNet,1024.0,none (Baltruschat 2019 says PLCO images were also used),0.807,1,Table 1,full text,published,fine-tuned
+Baltruschat 2019,10.1038/s41598-019-42294-8,ResNet-38-large-meta,ResNet-38,from scratch (X-ray only),448.0,"age, sex, view position",0.806,1,Table 6,full text,published,fine-tuned
+Baltruschat 2019,10.1038/s41598-019-42294-8,ResNet-50-large-meta,ResNet-50,from scratch (X-ray only),448.0,"age, sex, view position",0.795,1,Table 6,full text,published,fine-tuned
+Ma 2019,10.1007/978-3-030-32226-7_81,Cross-attention network (CAN2),2x DenseNet-121,ImageNet,224.0,none,0.817,1,Table 1,full text,published,fine-tuned
+Hermoza 2020,10.1007/978-3-030-59725-2_52,Region proposals + saliency refinement,DenseNet-121 + ResNet-34,ImageNet,512.0,none,0.821,1,Table 1,full text,published,fine-tuned
+Kim 2021,10.1109/cvpr46437.2021.01546,XProtoNet,DenseNet-121,ImageNet,512.0,none,0.822,1,Table 1,full text,published,fine-tuned
+Kim 2021,10.1109/cvpr46437.2021.01546,XProtoNet,ResNet-50,ImageNet,512.0,none,0.82,1,Table 1,full text,published,fine-tuned
+Hosseinzadeh Taher 2021,10.48550/arXiv.2108.05930,Supervised fine-tuning,ResNet-50,ImageNet (supervised),,none,0.817,10 (SD 0.0015),DXC14 results,full text,published,fine-tuned
+Hosseinzadeh Taher 2021,10.48550/arXiv.2108.05930,Supervised fine-tuning,ResNet-50,CheXpert (in-domain),,none,0.8199,10 (SD 0.0008),DXC14 results,full text,published,fine-tuned
+Taslimi 2022,10.48550/arXiv.2206.04246,SwinCheX (3-layer head),Swin-L,ImageNet-22k,224.0,none,0.81,1,Table 1,full text,published,fine-tuned
+Taslimi 2022,10.48550/arXiv.2206.04246,ViT baseline,ViT,ImageNet,224.0,none,0.779,1,Table 1,full text,published,fine-tuned
+Xiao 2023,10.1109/wacv56688.2023.00358,"MAE pre-training, fine-tuned",ViT-B/16,MAE on 0.5M chest X-rays,224.0,none,0.83,1,Table 6,full text,published,fine-tuned
+Xiao 2023,10.1109/wacv56688.2023.00358,"MAE pre-training, fine-tuned",ViT-S/16,MAE on 0.3M chest X-rays,224.0,none,0.823,1,Table 6,full text,published,fine-tuned
+Xiao 2023,10.1109/wacv56688.2023.00358,Supervised fine-tuning,ViT-S/16,ImageNet,224.0,none,0.796,1,Table 1,full text,published,fine-tuned
+Zhang 2023 (KAD),10.1038/s41467-023-40260-7,"Zero-shot, knowledge-enhanced CLIP-style model",ResNet-50,"MIMIC-CXR image-report pairs, no NIH labels",224.0,text prompts,0.789,1,"Table 2 (text gives 0.786, 95% CI 0.770-0.808)",full text,published,zero-shot
+Zhang 2023 (KAD),10.1038/s41467-023-40260-7,"Zero-shot, knowledge-enhanced CLIP-style model",ResNet-50,"MIMIC-CXR image-report pairs, no NIH labels",1024.0,text prompts,0.802,1,Table 2,full text,published,zero-shot
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",ConvNeXt-T,ImageNet / DINOv2,224.0,none,0.813,3 (SD 0.0011),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",ConvNeXt-T,ImageNet / DINOv2,224.0,none,0.8215,3 [0.815-0.827],T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",DenseNet-121,ImageNet / DINOv2,224.0,none,0.8073,3 (SD 0.0012),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",DenseNet-121,ImageNet / DINOv2,224.0,none,0.8158,3 [0.809-0.822],T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",Swin-T,ImageNet / DINOv2,224.0,none,0.804,3 (SD 0.0021),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",Swin-T,ImageNet / DINOv2,224.0,none,0.8097,3 [0.802-0.816],T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",DINOv2 ViT-B/14,ImageNet / DINOv2,224.0,none,0.8015,3 (SD 0.0006),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",DINOv2 ViT-B/14,ImageNet / DINOv2,224.0,none,0.808,3 [0.801-0.815],T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",ViT-B/16,ImageNet / DINOv2,224.0,none,0.7989,3 (SD 0.0015),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",ViT-B/16,ImageNet / DINOv2,224.0,none,0.8066,3 [0.800-0.812],T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, single seed (mean of 3)",ResNet-50,ImageNet / DINOv2,224.0,none,0.7758,3 (SD 0.0017),T1,own run,this work,fine-tuned
+This work (nb01),,"Supervised fine-tuning, 3-seed ensemble",ResNet-50,ImageNet / DINOv2,224.0,none,0.786,3 [0.778-0.793],T1,own run,this work,fine-tuned
+This work (nb04),,"Tuned recipe (Optuna), single seed (mean of 3)",ConvNeXt-T,ImageNet,320.0,none,0.8163,3,T14c,own run,this work,fine-tuned
+This work (nb04),,"Tuned recipe (Optuna), 3-seed ensemble",ConvNeXt-T,ImageNet,320.0,none,0.8257,3 [0.819-0.832],T14c,own run,this work,fine-tuned
+This work (nb03),,"Frozen ConvNeXt-T + cross-attention metadata head, 3-seed ensemble",ConvNeXt-T,ImageNet,224.0,"age, sex, view, follow-up #",0.8197,3 [0.813-0.826],T12,own run,this work,fine-tuned

@@ -1,0 +1,5 @@
+source,doi,model_and_split,mean_auc_14,note
+Gündel 2019,10.1007/978-3-030-13469-3_88,"DNet, random patient-wise split",0.841,official split gives 0.807 for the same model
+Gündel 2019,10.1007/978-3-030-13469-3_88,"DNet, mean over several random patient-wise splits",0.831,SD 0.019 across splits
+Baltruschat 2019,10.1038/s41598-019-42294-8,"ResNet-50-large-meta, 5 random patient-wise re-samplings",0.822,official split gives 0.795 for the same architecture
+Zhou 2022 (REFERS),10.1038/s42256-021-00425-9,"REFERS, 100% labels",0.847,"split described as 70/10/20, which is not the released test list"

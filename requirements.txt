@@ -1,0 +1,23 @@
+# Core (all preinstalled on the Kaggle Python image except where noted)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pillow>=10.0
+matplotlib>=3.8
+pyyaml>=6.0
+pyarrow>=14.0
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+transformers>=4.44
+# Optional
+open_clip_torch>=2.24   # BiomedCLIP encoder (pip install on Kaggle)
+pydicom>=2.4            # VinBigData competition DICOMs (notebooks 09, 10)
+pylibjpeg>=2.0          # JPEG-compressed DICOMs
+pylibjpeg-libjpeg>=2.1
+pylibjpeg-openjpeg>=2.3
+torchxrayvision>=1.2    # TorchXRayVision DenseNet probes (notebooks 06, 07, 09b)
+shap>=0.45              # EHR-branch explanations
+optuna>=3.6             # Bayesian hyperparameter search (stage C)
+pytest>=8.0

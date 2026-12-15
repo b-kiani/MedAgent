@@ -1,0 +1,22 @@
+{
+  "id": "bkiani86/medagent-fm-00-kaggle-setup",
+  "title": "MedAgent-FM 00 Kaggle setup",
+  "code_file": "../notebooks/00_medagent_fm_kaggle_setup.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "nih-chest-xrays/data",
+    "raddar/chest-xrays-indiana-university",
+    "montassarba/mimic-iv-clinical-database-demo-2-2",
+    "awsaf49/brats20-dataset-training-validation",
+    "avc0706/luna16",
+    "mathurinache/mosmeddata-chest-ct-scans-with-covid19"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

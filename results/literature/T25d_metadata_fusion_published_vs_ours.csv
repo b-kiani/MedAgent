@@ -1,0 +1,8 @@
+source,model,auc_image_only,auc_with_metadata,auc_metadata_masked_at_test,protocol,gain_with_metadata,gain_metadata_masked,auc_capacity_control_trained_without_metadata,gain_metadata_at_matched_capacity
+Baltruschat 2019,ResNet-50 off-the-shelf features,0.73,0.748,,5 random patient-wise re-samplings; mean AUC x100 in paper,0.018,,,
+Baltruschat 2019,ResNet-50 fine-tuned,0.817,0.82,,same,0.003,,,
+Baltruschat 2019,ResNet-50-1channel from scratch,0.819,0.82,,same,0.001,,,
+Baltruschat 2019,ResNet-50-large from scratch,0.821,0.822,,same,0.001,,,
+This work,"Frozen ConvNeXt-T, cross-attention head (p=0.25)",0.8164,0.8197,0.8194,official test list; 3-seed ensembles; masked = metadata absent at test,0.0032,0.0029,,
+This work,"Frozen ConvNeXt-T, concat head (p=0)",0.8164,0.8183,0.816,same,0.0019,-0.0004,,
+"This work (nb05, T18)","Frozen ConvNeXt-T, cross-attention head; control head trained with metadata masked",0.8164,0.82,,official test list; 3-seed ensembles; control = same head trained and tested without metadata,0.0035,0.0023,0.8187,0.0012
