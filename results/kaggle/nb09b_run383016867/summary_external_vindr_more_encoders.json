@@ -1,0 +1,6 @@
+{
+  "note": "Hand record of Kaggle run 383016867 (MedAgent-FM 09b VinDr more encoders, 2026-12-15). T28b and T28c were copied verbatim from the run's output. Its other tables repeat notebook 09's analyses for the two reference models only (tuned320, stageA_convnext_tiny) and were not copied; they match notebook 09 (tuned320 majority 0.9038 here vs 0.904 in 09).",
+  "kaggle_runtime_shown": "2h 6m 30s, GPU T4 x2",
+  "errors_dir": "none in the output",
+  "not_copied": "T28a (per finding), T28d-T29e (reference models only, already in nb09), figures"
+}

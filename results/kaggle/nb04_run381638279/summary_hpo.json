@@ -1,0 +1,11 @@
+{"status": {"search_exit_codes": [0, 0], "final_exit_codes": [0, 0]},
+ "plan": {"subset_size": 20000,
+  "stage_a_trial0": {"lr": 0.0002, "weight_decay": 0.0001, "batch_size": 64, "img_size": 224, "loss": "bce"},
+  "best_params": {"lr": 0.00027527905803622634, "weight_decay": 7.071233870853764e-06, "batch_size": 32, "img_size": 320, "loss": "bce"},
+  "final_epoch_seconds": 905.2388921415805},
+ "n_trials": {"RUNNING": 0, "COMPLETE": 19, "PRUNED": 12, "FAIL": 0, "WAITING": 0},
+ "best_trial": {"number": 25, "value": 0.8233258137355977},
+ "stage_a_default_trial": {"value": 0.8082949199491675},
+ "delong_significant_after_holm": 5,
+ "wall_clock_hours": 5.60882666654057,
+ "kaggle": {"kernel": "bcau2025/medagent-fm-04-hpo", "run_id": 381638279, "note": "copied by hand from summary_hpo.json; tuned_vs_stage_a is in tables/T14c"}}

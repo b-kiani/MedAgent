@@ -1,0 +1,10 @@
+{
+  "note": "Hand record of Kaggle run 383038202 (MedAgent-FM 10 final fixes, 2026-12-15). The tables in tables/ were copied verbatim from the run's output. The run's own summary_final_fixes.json (38 KB) repeats those tables; only the fields below were copied from it.",
+  "wall_clock_hours": 2.276327576902178,
+  "errors": {},
+  "worker_exit_codes": [0, 0],
+  "chosen_resnet50_recipe": "lr3e-4_ep10",
+  "dicom_failed": 0,
+  "kaggle_runtime_shown": "2h 21m 17s, GPU T4 x2",
+  "not_copied": "Retrained ResNet-50 weights and NIH predictions (results/resnet50/ in the Kaggle output). VinDr per-image predictions stayed in /tmp on Kaggle (competition rules)."
+}

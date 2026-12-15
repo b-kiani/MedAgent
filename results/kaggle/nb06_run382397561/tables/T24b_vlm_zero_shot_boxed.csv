@@ -1,0 +1,9 @@
+label,n_pos,n_neg,auroc
+Atelectasis,180,120,0.4379
+Cardiomegaly,146,120,0.6355
+Effusion,153,120,0.5827
+Infiltration,123,120,0.5613
+Mass,85,120,0.4994
+Nodule,79,120,0.5314
+Pneumonia,120,120,0.5502
+Pneumothorax,98,120,0.507

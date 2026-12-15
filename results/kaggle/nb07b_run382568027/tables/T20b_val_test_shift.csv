@@ -1,0 +1,3 @@
+model,val_cases,test_cases,val_risk_full,test_risk_full,val_mean_positive_findings,test_mean_positive_findings,val_frac_any_finding,test_frac_any_finding,val_median_margin,test_median_margin,val_risk_top50pct_margin,test_risk_top50pct_margin
+stage_a,8949,25596,0.2144,0.3415,0.619,1.0629,0.4105,0.6147,0.1447,0.1049,0.1403,0.3049
+tuned320,8949,25596,0.2196,0.3319,0.619,1.0629,0.4105,0.6147,0.1621,0.1279,0.1555,0.2989

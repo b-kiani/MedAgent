@@ -1,0 +1,58 @@
+{
+"errors": {},
+"fm_info": {
+"imagenet_convnext_tiny": ["general (supervised)", "ImageNet-22k -> 1k", "no"],
+"dinov2_vitb14": ["general (self-supervised)", "LVD-142M web images", "unknown"],
+"clip_vitb16": ["general (vision-language)", "OpenAI WIT-400M web pairs", "unknown"],
+"biomedclip": ["biomedical (vision-language)", "PMC-15M figure-caption pairs", "not listed"],
+"rad_dino": ["chest X-ray (self-supervised)", "MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX", "yes, all images (no labels)"],
+"xrv_chex": ["chest X-ray (supervised)", "CheXpert", "no"],
+"xrv_mimic": ["chest X-ray (supervised)", "MIMIC-CXR (CheXpert labels)", "no"]
+},
+"vlm_exit_code": 0,
+"T22": [
+{"model": "biomedclip", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5982, "test_macro_auroc_sd": 0.0192, "iu_macro_auroc": 0.6639, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "biomedclip", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.6018, "test_macro_auroc_sd": 0.0143, "iu_macro_auroc": 0.6276, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "biomedclip", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.7205, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.7581, "diff_vs_imagenet_probe": 0.0272, "diff_ci95_low": 0.0186, "diff_ci95_high": 0.0372, "test_ci95_low": 0.7129, "test_ci95_high": 0.7281},
+{"model": "clip_vitb16", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5298, "test_macro_auroc_sd": 0.011, "iu_macro_auroc": 0.5315, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "clip_vitb16", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.522, "test_macro_auroc_sd": 0.0145, "iu_macro_auroc": 0.5285, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "clip_vitb16", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.6801, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.659, "diff_vs_imagenet_probe": -0.0132, "diff_ci95_low": -0.0205, "diff_ci95_high": -0.0058, "test_ci95_low": 0.6721, "test_ci95_high": 0.6877},
+{"model": "dinov2_vitb14", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5402, "test_macro_auroc_sd": 0.0274, "iu_macro_auroc": 0.5602, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "dinov2_vitb14", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5451, "test_macro_auroc_sd": 0.0067, "iu_macro_auroc": 0.5565, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "dinov2_vitb14", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.6988, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.6927, "diff_vs_imagenet_probe": 0.0055, "diff_ci95_low": -0.0029, "diff_ci95_high": 0.0143, "test_ci95_low": 0.6901, "test_ci95_high": 0.7069},
+{"model": "imagenet_convnext_tiny", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5367, "test_macro_auroc_sd": 0.014, "iu_macro_auroc": 0.5602, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "imagenet_convnext_tiny", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5434, "test_macro_auroc_sd": 0.0105, "iu_macro_auroc": 0.5623, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "imagenet_convnext_tiny", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.6933, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.6923, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "rad_dino", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5809, "test_macro_auroc_sd": 0.0152, "iu_macro_auroc": 0.5824, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "rad_dino", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5861, "test_macro_auroc_sd": 0.0274, "iu_macro_auroc": 0.5779, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "rad_dino", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.7888, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.7915, "diff_vs_imagenet_probe": 0.0955, "diff_ci95_low": 0.0873, "diff_ci95_high": 0.1037, "test_ci95_low": 0.7814, "test_ci95_high": 0.7962},
+{"model": "xrv_chex", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5601, "test_macro_auroc_sd": 0.0176, "iu_macro_auroc": 0.5942, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "xrv_chex", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5708, "test_macro_auroc_sd": 0.014, "iu_macro_auroc": 0.621, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "xrv_chex", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.6775, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.695, "diff_vs_imagenet_probe": -0.0158, "diff_ci95_low": -0.0246, "diff_ci95_high": -0.0051, "test_ci95_low": 0.6694, "test_ci95_high": 0.6858},
+{"model": "xrv_mimic", "train_fraction": 0.01, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5362, "test_macro_auroc_sd": 0.0158, "iu_macro_auroc": 0.5909, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "xrv_mimic", "train_fraction": 0.1, "n_seeds_or_draws": 3, "test_macro_auroc": 0.5435, "test_macro_auroc_sd": 0.0149, "iu_macro_auroc": 0.6106, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "xrv_mimic", "train_fraction": 1.0, "n_seeds_or_draws": 1, "test_macro_auroc": 0.6043, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.6296, "diff_vs_imagenet_probe": -0.089, "diff_ci95_low": -0.1, "diff_ci95_high": -0.0773, "test_ci95_low": 0.596, "test_ci95_high": 0.6124},
+{"model": "fine-tuned ConvNeXt-T (Stage A, 224 px)", "train_fraction": 1.0, "n_seeds_or_draws": 3, "test_macro_auroc": 0.8215, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.8595, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN},
+{"model": "fine-tuned ConvNeXt-T (tuned)", "train_fraction": 1.0, "n_seeds_or_draws": 3, "test_macro_auroc": 0.8257, "test_macro_auroc_sd": NaN, "iu_macro_auroc": 0.8634, "diff_vs_imagenet_probe": NaN, "diff_ci95_low": NaN, "diff_ci95_high": NaN, "test_ci95_low": NaN, "test_ci95_high": NaN}
+],
+"T23": [
+{"model": "clip_vitb16", "test_macro_auroc": 0.5149, "iu_macro_auroc": 0.5155, "auroc_Atelectasis": 0.5253, "auroc_Cardiomegaly": 0.4608, "auroc_Effusion": 0.5026, "auroc_Infiltration": 0.4621, "auroc_Mass": 0.5499, "auroc_Nodule": 0.5738, "auroc_Pneumonia": 0.4543, "auroc_Pneumothorax": 0.5543, "auroc_Consolidation": 0.4828, "auroc_Edema": 0.4172, "auroc_Emphysema": 0.5469, "auroc_Fibrosis": 0.6133, "auroc_Pleural_Thickening": 0.5501, "auroc_Hernia": 0.5147},
+{"model": "biomedclip", "test_macro_auroc": 0.6442, "iu_macro_auroc": 0.7451, "auroc_Atelectasis": 0.4854, "auroc_Cardiomegaly": 0.7181, "auroc_Effusion": 0.7333, "auroc_Infiltration": 0.6597, "auroc_Mass": 0.6957, "auroc_Nodule": 0.6224, "auroc_Pneumonia": 0.6522, "auroc_Pneumothorax": 0.7092, "auroc_Consolidation": 0.6555, "auroc_Edema": 0.771, "auroc_Emphysema": 0.6736, "auroc_Fibrosis": 0.5267, "auroc_Pleural_Thickening": 0.648, "auroc_Hernia": 0.4682}
+],
+"T24": [
+{"model": "Qwen2.5-VL-3B (zero-shot)", "n_boxes": 984, "mean_p_orig": 0.4606, "mean_drop_box_masked": 0.0201, "mean_drop_moved_mask": 0.0015, "frac_box_drop_gt_moved": 0.5803, "wilcoxon_p": 0.0, "relative_drop_box": 0.0},
+{"model": "fine-tuned ConvNeXt-T (Stage A)", "n_boxes": 984, "mean_p_orig": 0.2878, "mean_drop_box_masked": 0.109, "mean_drop_moved_mask": 0.0265, "frac_box_drop_gt_moved": 0.811, "wilcoxon_p": 0.0, "relative_drop_box": 0.3248}
+],
+"T24b": [
+{"label": "Atelectasis", "n_pos": 180, "n_neg": 120, "auroc": 0.4379},
+{"label": "Cardiomegaly", "n_pos": 146, "n_neg": 120, "auroc": 0.6355},
+{"label": "Effusion", "n_pos": 153, "n_neg": 120, "auroc": 0.5827},
+{"label": "Infiltration", "n_pos": 123, "n_neg": 120, "auroc": 0.5613},
+{"label": "Mass", "n_pos": 85, "n_neg": 120, "auroc": 0.4994},
+{"label": "Nodule", "n_pos": 79, "n_neg": 120, "auroc": 0.5314},
+{"label": "Pneumonia", "n_pos": 120, "n_neg": 120, "auroc": 0.5502},
+{"label": "Pneumothorax", "n_pos": 98, "n_neg": 120, "auroc": 0.507}
+],
+"wall_clock_hours": 1.1432620981004502,
+"note": "family/pretraining/nih_images_in_pretraining columns of T22 omitted here; they are given per model in fm_info."
+}

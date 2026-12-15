@@ -1,0 +1,3 @@
+model,n_boxes,mean_p_orig,mean_drop_box_masked,mean_drop_moved_mask,frac_box_drop_gt_moved,wilcoxon_p,relative_drop_box
+Qwen2.5-VL-3B (zero-shot),984,0.4606,0.0201,0.0015,0.5803,0.0,0.0
+fine-tuned ConvNeXt-T (Stage A),984,0.2878,0.109,0.0265,0.811,0.0,0.3248

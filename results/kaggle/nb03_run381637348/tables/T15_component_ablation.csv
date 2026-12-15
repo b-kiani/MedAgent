@@ -1,0 +1,6 @@
+component,metric,without,with,change,source,ci95_low,ci95_high
+seed ensemble (3 seeds) vs single-seed mean,"macro-AUROC, NIH test",0.8130453590819395,0.8215087090315374,0.0084633499495978,T1,,
+temperature scaling,"macro ECE, NIH test (lower is better)",0.0112228294751187,0.0101266837200486,-0.00109614575507,T6,,
+QA deferral (25% of cases deferred),mean per-finding accuracy of accepted cases,0.6585264438639965,0.6717067200712061,0.0131802762072096,T11c,0.0117199071599626,0.0148376903909134
+"fusion head cross_attn_p0.25, metadata given at test, vs frozen image head","macro-AUROC, NIH test",0.8164382213049215,0.8196669312090001,0.0032287099040786,T12,0.0016906271226994,0.0048007647304724
+"fusion head cross_attn_p0.25, metadata masked at test, vs frozen image head","macro-AUROC, NIH test",0.8164382213049215,0.8193603163938167,0.0029220950888951,T12,0.0013370384942722,0.0045558971060799

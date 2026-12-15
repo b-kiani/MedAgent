@@ -1,0 +1,11 @@
+model,score,aurc,oracle_aurc,aurc_minus_ours,diff_ci95_low,diff_ci95_high,risk_at_50pct,risk_at_80pct,risk_full,guarantee_alpha,guarantee_coverage_mean,guarantee_violation_rate
+stage_a,min threshold margin (ours),0.2756,0.1788,0.0,0.0,0.0,0.3049,0.3314,0.3415,0.3215,0.4736,0.01
+stage_a,mean threshold margin,0.2345,0.1788,-0.0411,-0.0438,-0.0383,0.2614,0.3162,0.3415,0.3215,0.7176,0.05
+stage_a,mean binary entropy,0.2007,0.1788,-0.0748,-0.0781,-0.0718,0.2233,0.2989,0.3415,0.3215,0.8222,0.005
+stage_a,mean max-probability,0.2077,0.1788,-0.0679,-0.071,-0.065,0.2328,0.307,0.3415,0.3215,0.7825,0.04
+stage_a,seed disagreement,0.2122,0.1788,-0.0634,-0.0665,-0.0603,0.2381,0.3069,0.3415,0.3215,0.7847,0.02
+tuned320,min threshold margin (ours),0.2747,0.1766,0.0,0.0,0.0,0.2989,0.3221,0.3319,0.3119,0.4424,0.015
+tuned320,mean threshold margin,0.2366,0.1766,-0.0381,-0.0405,-0.0356,0.2617,0.309,0.3319,0.3119,0.6945,0.015
+tuned320,mean binary entropy,0.1985,0.1766,-0.0762,-0.079,-0.0731,0.2195,0.2889,0.3319,0.3119,0.8258,0.0
+tuned320,mean max-probability,0.2057,0.1766,-0.069,-0.0719,-0.0659,0.2285,0.2954,0.3319,0.3119,0.7954,0.01
+tuned320,seed disagreement,0.2134,0.1766,-0.0613,-0.0641,-0.0581,0.2383,0.3011,0.3319,0.3119,0.7605,0.005

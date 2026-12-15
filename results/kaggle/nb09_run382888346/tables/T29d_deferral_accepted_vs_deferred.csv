@@ -1,0 +1,5 @@
+model,set,n_cases,target_val_deferral,deferral_rate,accuracy_all,accuracy_accepted,accuracy_deferred,error_cases,margin_auroc_for_error_cases
+tuned320,NIH test,25596,0.2,0.2393,0.6162,0.6329,0.563,0.9418,0.7738
+tuned320,VinDr,15000,0.2,0.2322,0.7698,0.7924,0.6954,0.8379,0.7532
+stageA_convnext_tiny,NIH test,25596,0.2,0.2475,0.6221,0.6378,0.5743,0.9344,0.7574
+stageA_convnext_tiny,VinDr,15000,0.2,0.2407,0.7802,0.8031,0.708,0.8296,0.7082

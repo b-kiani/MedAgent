@@ -1,0 +1,7 @@
+{
+  "note": "Rebuilt locally from the run's summary_extras.json: errors, exit codes and wall clock as the run reported them; T26/T27a/T27b/T27b_priors/T27c are in tables/ (verbatim copies). The run's T27c bootstrap CIs are NaN (AURC 0/0 bug, fixed in scripts/run_extras.py); notebook 09 recomputes T27c.",
+  "run": 382872509,
+  "errors": {},
+  "worker_exit_codes": [0, 0],
+  "wall_clock_hours": 1.4207335373428134
+}

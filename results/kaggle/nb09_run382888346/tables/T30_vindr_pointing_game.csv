@@ -1,0 +1,13 @@
+model,method,n_pairs,hit_rate,hit_ci95_low,hit_ci95_high,chance,mcnemar_p_vs_gradcam,nih_model,nih_n_boxes,nih_hit_rate,nih_chance
+stageA_convnext_tiny,gradcam,1141,0.4829,0.4542,0.5132,0.0702,,convnext_tiny,984,0.5112,0.0754
+stageA_convnext_tiny,ig,1141,0.5469,0.5173,0.5756,0.0702,0.0001,convnext_tiny,984,0.4817,0.0754
+stageA_densenet121,gradcam,1141,0.2314,0.2054,0.256,0.0702,,densenet121,984,0.31,0.0754
+stageA_densenet121,ig,1141,0.4163,0.3905,0.4448,0.0702,0.0,densenet121,984,0.4482,0.0754
+stageA_dinov2_vitb14,gradcam,1141,0.4198,0.3916,0.4492,0.0702,,dinov2_vitb14,984,0.4807,0.0754
+stageA_dinov2_vitb14,ig,1141,0.4996,0.469,0.5314,0.0702,0.0,dinov2_vitb14,984,0.44,0.0754
+stageA_dinov2_vitb14,rollout,1141,0.0324,0.0222,0.0429,0.0702,0.0,dinov2_vitb14,984,0.0051,0.0754
+stageA_vit_base,gradcam,1141,0.1639,0.1413,0.186,0.0702,,vit_base,984,0.1301,0.0754
+stageA_vit_base,ig,1141,0.4926,0.4615,0.5219,0.0702,0.0,vit_base,984,0.4278,0.0754
+stageA_vit_base,rollout,1141,0.2095,0.1862,0.2338,0.0702,0.0037,vit_base,984,0.1545,0.0754
+tuned320,gradcam,1141,0.5933,0.5662,0.6219,0.0687,,convnext_tiny-tuned320,984,0.5528,0.0754
+tuned320,ig,1141,0.5548,0.5265,0.5845,0.0687,0.0233,convnext_tiny-tuned320,984,0.4868,0.0754

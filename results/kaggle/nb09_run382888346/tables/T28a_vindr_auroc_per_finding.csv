@@ -1,0 +1,111 @@
+model,kind,finding,vindr_n_pos,vindr_prevalence,vindr_auroc,nih_test_n_pos,nih_test_auroc,drop
+stageA_convnext_tiny,fine-tuned,Atelectasis,62,0.0041,0.7959,3279,0.7866,-0.0092
+stageA_convnext_tiny,fine-tuned,Cardiomegaly,1817,0.1211,0.9003,1069,0.8999,-0.0004
+stageA_convnext_tiny,fine-tuned,Consolidation,121,0.0081,0.9734,1815,0.7633,-0.2101
+stageA_convnext_tiny,fine-tuned,Infiltration,245,0.0163,0.8799,6112,0.7088,-0.1711
+stageA_convnext_tiny,fine-tuned,Nodule/Mass,405,0.027,0.9025,3052,0.7953,-0.1072
+stageA_convnext_tiny,fine-tuned,Pleural effusion,634,0.0423,0.9587,4658,0.8364,-0.1222
+stageA_convnext_tiny,fine-tuned,Pleural thickening,882,0.0588,0.8885,1143,0.7834,-0.1051
+stageA_convnext_tiny,fine-tuned,Pneumothorax,58,0.0039,0.9422,2665,0.8784,-0.0639
+stageA_convnext_tiny,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8551,435,0.8316,-0.0235
+stageA_convnext_tiny,fine-tuned,Any abnormality,4352,0.2901,0.8743,15735,0.7402,-0.1341
+stageA_densenet121,fine-tuned,Atelectasis,62,0.0041,0.8097,3279,0.7803,-0.0295
+stageA_densenet121,fine-tuned,Cardiomegaly,1817,0.1211,0.8946,1069,0.8957,0.0011
+stageA_densenet121,fine-tuned,Consolidation,121,0.0081,0.9688,1815,0.7549,-0.2139
+stageA_densenet121,fine-tuned,Infiltration,245,0.0163,0.8181,6112,0.6978,-0.1203
+stageA_densenet121,fine-tuned,Nodule/Mass,405,0.027,0.8833,3052,0.7843,-0.099
+stageA_densenet121,fine-tuned,Pleural effusion,634,0.0423,0.9629,4658,0.8377,-0.1252
+stageA_densenet121,fine-tuned,Pleural thickening,882,0.0588,0.8836,1143,0.7888,-0.0948
+stageA_densenet121,fine-tuned,Pneumothorax,58,0.0039,0.9155,2665,0.8685,-0.047
+stageA_densenet121,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8289,435,0.8339,0.0051
+stageA_densenet121,fine-tuned,Any abnormality,4352,0.2901,0.8725,15735,0.733,-0.1396
+stageA_resnet50,fine-tuned,Atelectasis,62,0.0041,0.7062,3279,0.7671,0.0609
+stageA_resnet50,fine-tuned,Cardiomegaly,1817,0.1211,0.9044,1069,0.8824,-0.022
+stageA_resnet50,fine-tuned,Consolidation,121,0.0081,0.948,1815,0.7362,-0.2118
+stageA_resnet50,fine-tuned,Infiltration,245,0.0163,0.7652,6112,0.6939,-0.0713
+stageA_resnet50,fine-tuned,Nodule/Mass,405,0.027,0.827,3052,0.732,-0.095
+stageA_resnet50,fine-tuned,Pleural effusion,634,0.0423,0.9455,4658,0.8264,-0.1191
+stageA_resnet50,fine-tuned,Pleural thickening,882,0.0588,0.8544,1143,0.7457,-0.1088
+stageA_resnet50,fine-tuned,Pneumothorax,58,0.0039,0.8364,2665,0.8442,0.0078
+stageA_resnet50,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.7823,435,0.8018,0.0195
+stageA_resnet50,fine-tuned,Any abnormality,4352,0.2901,0.8563,15735,0.7265,-0.1298
+stageA_swin_tiny,fine-tuned,Atelectasis,62,0.0041,0.7661,3279,0.7793,0.0132
+stageA_swin_tiny,fine-tuned,Cardiomegaly,1817,0.1211,0.8963,1069,0.8911,-0.0052
+stageA_swin_tiny,fine-tuned,Consolidation,121,0.0081,0.9742,1815,0.7539,-0.2203
+stageA_swin_tiny,fine-tuned,Infiltration,245,0.0163,0.8256,6112,0.7034,-0.1222
+stageA_swin_tiny,fine-tuned,Nodule/Mass,405,0.027,0.8732,3052,0.7749,-0.0984
+stageA_swin_tiny,fine-tuned,Pleural effusion,634,0.0423,0.9601,4658,0.8321,-0.128
+stageA_swin_tiny,fine-tuned,Pleural thickening,882,0.0588,0.8888,1143,0.7727,-0.1161
+stageA_swin_tiny,fine-tuned,Pneumothorax,58,0.0039,0.9321,2665,0.8687,-0.0634
+stageA_swin_tiny,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8327,435,0.8277,-0.0051
+stageA_swin_tiny,fine-tuned,Any abnormality,4352,0.2901,0.878,15735,0.7346,-0.1434
+stageA_vit_base,fine-tuned,Atelectasis,62,0.0041,0.7587,3279,0.7656,0.0069
+stageA_vit_base,fine-tuned,Cardiomegaly,1817,0.1211,0.8918,1069,0.8981,0.0063
+stageA_vit_base,fine-tuned,Consolidation,121,0.0081,0.974,1815,0.7567,-0.2173
+stageA_vit_base,fine-tuned,Infiltration,245,0.0163,0.8611,6112,0.7069,-0.1542
+stageA_vit_base,fine-tuned,Nodule/Mass,405,0.027,0.8515,3052,0.7589,-0.0926
+stageA_vit_base,fine-tuned,Pleural effusion,634,0.0423,0.9462,4658,0.8298,-0.1164
+stageA_vit_base,fine-tuned,Pleural thickening,882,0.0588,0.865,1143,0.7733,-0.0917
+stageA_vit_base,fine-tuned,Pneumothorax,58,0.0039,0.8824,2665,0.8606,-0.0218
+stageA_vit_base,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8126,435,0.8341,0.0215
+stageA_vit_base,fine-tuned,Any abnormality,4352,0.2901,0.8865,15735,0.7331,-0.1535
+stageA_dinov2_vitb14,fine-tuned,Atelectasis,62,0.0041,0.728,3279,0.7754,0.0474
+stageA_dinov2_vitb14,fine-tuned,Cardiomegaly,1817,0.1211,0.8835,1069,0.8967,0.0133
+stageA_dinov2_vitb14,fine-tuned,Consolidation,121,0.0081,0.9798,1815,0.757,-0.2227
+stageA_dinov2_vitb14,fine-tuned,Infiltration,245,0.0163,0.8794,6112,0.7111,-0.1682
+stageA_dinov2_vitb14,fine-tuned,Nodule/Mass,405,0.027,0.8572,3052,0.7669,-0.0903
+stageA_dinov2_vitb14,fine-tuned,Pleural effusion,634,0.0423,0.9571,4658,0.8318,-0.1253
+stageA_dinov2_vitb14,fine-tuned,Pleural thickening,882,0.0588,0.8726,1143,0.7727,-0.0999
+stageA_dinov2_vitb14,fine-tuned,Pneumothorax,58,0.0039,0.9018,2665,0.8657,-0.0361
+stageA_dinov2_vitb14,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8267,435,0.8246,-0.0021
+stageA_dinov2_vitb14,fine-tuned,Any abnormality,4352,0.2901,0.8857,15735,0.7365,-0.1491
+tuned320,fine-tuned,Atelectasis,62,0.0041,0.7849,3279,0.7893,0.0044
+tuned320,fine-tuned,Cardiomegaly,1817,0.1211,0.9054,1069,0.903,-0.0023
+tuned320,fine-tuned,Consolidation,121,0.0081,0.9716,1815,0.7551,-0.2166
+tuned320,fine-tuned,Infiltration,245,0.0163,0.8763,6112,0.7063,-0.17
+tuned320,fine-tuned,Nodule/Mass,405,0.027,0.9296,3052,0.7996,-0.1299
+tuned320,fine-tuned,Pleural effusion,634,0.0423,0.9602,4658,0.839,-0.1212
+tuned320,fine-tuned,Pleural thickening,882,0.0588,0.9022,1143,0.798,-0.1042
+tuned320,fine-tuned,Pneumothorax,58,0.0039,0.9429,2665,0.8725,-0.0704
+tuned320,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8609,435,0.8426,-0.0184
+tuned320,fine-tuned,Any abnormality,4352,0.2901,0.8683,15735,0.7376,-0.1307
+tuned224,fine-tuned,Atelectasis,62,0.0041,0.8012,3279,0.7885,-0.0127
+tuned224,fine-tuned,Cardiomegaly,1817,0.1211,0.8897,1069,0.902,0.0123
+tuned224,fine-tuned,Consolidation,121,0.0081,0.9715,1815,0.7615,-0.21
+tuned224,fine-tuned,Infiltration,245,0.0163,0.8916,6112,0.7088,-0.1828
+tuned224,fine-tuned,Nodule/Mass,405,0.027,0.9014,3052,0.7853,-0.1161
+tuned224,fine-tuned,Pleural effusion,634,0.0423,0.9545,4658,0.8368,-0.1177
+tuned224,fine-tuned,Pleural thickening,882,0.0588,0.8834,1143,0.7847,-0.0986
+tuned224,fine-tuned,Pneumothorax,58,0.0039,0.9241,2665,0.8771,-0.0471
+tuned224,fine-tuned,Pulmonary fibrosis,1017,0.0678,0.8373,435,0.8327,-0.0046
+tuned224,fine-tuned,Any abnormality,4352,0.2901,0.881,15735,0.7411,-0.1399
+fm_rad_dino,frozen probe,Atelectasis,62,0.0041,0.6415,3279,0.7551,0.1136
+fm_rad_dino,frozen probe,Cardiomegaly,1817,0.1211,0.8734,1069,0.8843,0.011
+fm_rad_dino,frozen probe,Consolidation,121,0.0081,0.963,1815,0.7386,-0.2243
+fm_rad_dino,frozen probe,Infiltration,245,0.0163,0.7919,6112,0.6956,-0.0964
+fm_rad_dino,frozen probe,Nodule/Mass,405,0.027,0.8441,3052,0.7644,-0.0797
+fm_rad_dino,frozen probe,Pleural effusion,634,0.0423,0.9106,4658,0.8072,-0.1034
+fm_rad_dino,frozen probe,Pleural thickening,882,0.0588,0.8327,1143,0.7809,-0.0518
+fm_rad_dino,frozen probe,Pneumothorax,58,0.0039,0.9731,2665,0.8692,-0.1038
+fm_rad_dino,frozen probe,Pulmonary fibrosis,1017,0.0678,0.8447,435,0.8294,-0.0153
+fm_rad_dino,frozen probe,Any abnormality,4352,0.2901,0.8584,15735,0.727,-0.1314
+fm_imagenet_convnext_tiny,frozen probe,Atelectasis,62,0.0041,0.4951,3279,0.6847,0.1896
+fm_imagenet_convnext_tiny,frozen probe,Cardiomegaly,1817,0.1211,0.7187,1069,0.766,0.0474
+fm_imagenet_convnext_tiny,frozen probe,Consolidation,121,0.0081,0.7632,1815,0.6799,-0.0832
+fm_imagenet_convnext_tiny,frozen probe,Infiltration,245,0.0163,0.6894,6112,0.6635,-0.0259
+fm_imagenet_convnext_tiny,frozen probe,Nodule/Mass,405,0.027,0.7064,3052,0.6525,-0.054
+fm_imagenet_convnext_tiny,frozen probe,Pleural effusion,634,0.0423,0.7921,4658,0.7466,-0.0455
+fm_imagenet_convnext_tiny,frozen probe,Pleural thickening,882,0.0588,0.7304,1143,0.6985,-0.0319
+fm_imagenet_convnext_tiny,frozen probe,Pneumothorax,58,0.0039,0.7272,2665,0.7971,0.07
+fm_imagenet_convnext_tiny,frozen probe,Pulmonary fibrosis,1017,0.0678,0.6895,435,0.7688,0.0793
+fm_imagenet_convnext_tiny,frozen probe,Any abnormality,4352,0.2901,0.7066,15735,0.6842,-0.0224
+fm_dinov2_vitb14,frozen probe,Atelectasis,62,0.0041,0.4607,3279,0.6954,0.2347
+fm_dinov2_vitb14,frozen probe,Cardiomegaly,1817,0.1211,0.7235,1069,0.7706,0.0471
+fm_dinov2_vitb14,frozen probe,Consolidation,121,0.0081,0.8474,1815,0.6881,-0.1593
+fm_dinov2_vitb14,frozen probe,Infiltration,245,0.0163,0.7172,6112,0.6731,-0.0441
+fm_dinov2_vitb14,frozen probe,Nodule/Mass,405,0.027,0.746,3052,0.6686,-0.0773
+fm_dinov2_vitb14,frozen probe,Pleural effusion,634,0.0423,0.8119,4658,0.7581,-0.0538
+fm_dinov2_vitb14,frozen probe,Pleural thickening,882,0.0588,0.7664,1143,0.7089,-0.0576
+fm_dinov2_vitb14,frozen probe,Pneumothorax,58,0.0039,0.806,2665,0.8118,0.0057
+fm_dinov2_vitb14,frozen probe,Pulmonary fibrosis,1017,0.0678,0.6962,435,0.7668,0.0705
+fm_dinov2_vitb14,frozen probe,Any abnormality,4352,0.2901,0.7655,15735,0.6952,-0.0703

@@ -1,0 +1,7 @@
+config,test_macro_auroc,effect,diff,diff_ci95_low,diff_ci95_high,p_boot,holm_significant
+image_only,0.8164,,,,,,
+cross_attn_meta,0.82,,,,,,
+cross_attn_meta_masked,0.8187,,,,,,
+cross_attn_meta minus cross_attn_meta_masked,,metadata at matched capacity,0.0012,0.0003,0.0023,0.008,True
+cross_attn_meta_masked minus image_only,,head capacity without metadata,0.0023,0.001,0.0037,0.002,True
+cross_attn_meta minus image_only,,total (as in nb03),0.0035,0.0019,0.0054,0.0,True

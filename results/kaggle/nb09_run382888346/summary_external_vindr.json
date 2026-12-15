@@ -1,0 +1,17 @@
+{
+  "note": "Key fields of the run's summary_external_vindr.json (52 KB), copied by hand. Tables are in tables/: T28b, T29b, T29c, T29e, T28d_radiologists are copies of the run's CSVs (T28b rounded to 5 significant digits, its 'findings' column dropped: 9 findings for any/majority, 8 for unanimous, without Atelectasis); T28a is rounded to 4 decimals; T28c, T28d_readers_vs_model, T28e (macro only), T28f, T29a, T29d, T30 and nb08_t27c_rerun/T27c were taken from the summary JSON (4 decimals). Not copied (in the Kaggle output only): T28d_curves, T28e per finding, T29c_priors, T30b. Competition rules forbid redistributing VinDr data; these are aggregate results only.",
+  "run": 382888346,
+  "wall_clock_hours": 2.682002693083551,
+  "errors": {},
+  "analysis_errors": {},
+  "worker_exit_codes": [0, 0],
+  "job_errors": "fmnih/fmvd for biomedclip, clip_vitb16, xrv_chex, xrv_mimic: ModuleNotFoundError (open_clip, torchxrayvision not installed); rerun in notebook 09b",
+  "tuned_size": 320,
+  "vindr_readers_per_image": {"3": 15000},
+  "dicom_failed": 0,
+  "vindr_images_used": 15000,
+  "findings_evaluated": ["Atelectasis", "Cardiomegaly", "Consolidation", "Infiltration", "Nodule/Mass", "Pleural effusion", "Pleural thickening", "Pneumothorax", "Pulmonary fibrosis"],
+  "vindr_majority_prevalence": {"Atelectasis": 0.0041, "Cardiomegaly": 0.1211, "Consolidation": 0.0081, "Infiltration": 0.0163, "Nodule/Mass": 0.027, "Pleural effusion": 0.0423, "Pleural thickening": 0.0588, "Pneumothorax": 0.0039, "Pulmonary fibrosis": 0.0678},
+  "vindr_any_abnormality_majority": 0.2901,
+  "dicom_headers": {"voi_lut_share": 0.9718, "monochrome1_share": 0.1762, "sex_counts": {"O": 5145, "M": 3840, "F": 3514, "": 2501}, "age_known_share": 0.25066666666666665, "manufacturers": {"": 15000}}
+}

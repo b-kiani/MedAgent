@@ -1,0 +1,7 @@
+model,n_seeds,test_macro_auroc,iu_macro_auroc,test_macro_ece,comparison,diff,diff_ci95_low,diff_ci95_high,p_boot
+"stage_a (default HP, 224 px)",3.0,0.8215,0.8595,0.0112,,,,,
+"tuned HP, 224 px",3.0,0.8218,0.8563,0.0103,,,,,
+"tuned HP, 320 px",3.0,0.8257,0.8634,0.017,,,,,
+,,,,,"tuned HP, 224 px minus stage_a (default HP, 224 px)",0.0003,-0.0019,0.0025,0.858
+,,,,,"tuned HP, 320 px minus stage_a (default HP, 224 px)",0.0042,0.0009,0.0075,0.006
+,,,,,"tuned HP, 320 px minus tuned HP, 224 px",0.0039,0.0017,0.0061,0.0

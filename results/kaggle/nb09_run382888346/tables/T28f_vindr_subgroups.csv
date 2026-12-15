@@ -1,0 +1,16 @@
+model,variable,level,n_images,n_findings,any_mapped_finding_prevalence,macro_auroc,ci95_low,ci95_high
+tuned320,sex,M,3840,9,0.4169,0.8715,0.8607,0.8822
+tuned320,sex,F,3514,9,0.4513,0.8652,0.8488,0.8814
+tuned320,age,<40,854,7,0.226,0.9224,0.9036,0.9392
+tuned320,age,40-59,1265,9,0.5597,0.8678,0.8492,0.8859
+tuned320,age,>=60,1641,8,0.7495,0.8098,0.7874,0.8314
+stageA_convnext_tiny,sex,M,3840,9,0.4169,0.866,0.8563,0.8762
+stageA_convnext_tiny,sex,F,3514,9,0.4513,0.8629,0.8494,0.877
+stageA_convnext_tiny,age,<40,854,7,0.226,0.9163,0.8975,0.9335
+stageA_convnext_tiny,age,40-59,1265,9,0.5597,0.8593,0.8424,0.8756
+stageA_convnext_tiny,age,>=60,1641,8,0.7495,0.8054,0.7873,0.823
+fm_rad_dino,sex,M,3840,9,0.4169,0.8204,0.8086,0.8325
+fm_rad_dino,sex,F,3514,9,0.4513,0.827,0.8102,0.8443
+fm_rad_dino,age,<40,854,7,0.226,0.8875,0.8633,0.9106
+fm_rad_dino,age,40-59,1265,9,0.5597,0.8082,0.7889,0.8281
+fm_rad_dino,age,>=60,1641,8,0.7495,0.7582,0.7364,0.7802

@@ -1,0 +1,24 @@
+model,train_fraction,n_seeds_or_draws,test_macro_auroc,test_macro_auroc_sd,iu_macro_auroc,family,pretraining,nih_images_in_pretraining,diff_vs_imagenet_probe,diff_ci95_low,diff_ci95_high,test_ci95_low,test_ci95_high
+biomedclip,0.01,3,0.6640157806064391,0.015917741470418665,0.729417658723206,biomedical (vision-language),PMC-15M figure-caption pairs,not listed,,,,,
+biomedclip,0.1,3,0.7262659847124971,0.002898951977867158,0.7638760230021863,biomedical (vision-language),PMC-15M figure-caption pairs,not listed,,,,,
+biomedclip,1.0,1,0.7466891032493678,,0.7784736381581207,biomedical (vision-language),PMC-15M figure-caption pairs,not listed,0.016591862656252232,0.010576279959898677,0.02271759543179956,0.7389212952159045,0.753990787151057
+clip_vitb16,0.01,3,0.5840441891942829,0.01129107328254753,0.5867508375950118,general (vision-language),OpenAI WIT-400M web pairs,unknown,,,,,
+clip_vitb16,0.1,3,0.6550648116200608,0.006858808644566677,0.6546777661971922,general (vision-language),OpenAI WIT-400M web pairs,unknown,,,,,
+clip_vitb16,1.0,1,0.7058589047512728,,0.7105360224549621,general (vision-language),OpenAI WIT-400M web pairs,unknown,-0.024238931128908736,-0.02988848481666133,-0.019247708960501823,0.6981220778251421,0.7133698073302468
+dinov2_vitb14,0.01,3,0.6146890803944332,0.012568784672621788,0.6344112189070258,general (self-supervised),LVD-142M web images,unknown,,,,,
+dinov2_vitb14,0.1,3,0.6974602588701737,0.0014234123092614428,0.7174446524709098,general (self-supervised),LVD-142M web images,unknown,,,,,
+dinov2_vitb14,1.0,1,0.7450649217681349,,0.7537585134294554,general (self-supervised),LVD-142M web images,unknown,0.014967046247301052,0.010593259003177924,0.01944309943139686,0.7379686638364495,0.7520757483450663
+imagenet_convnext_tiny,0.01,3,0.5937966445022046,0.012091940277069507,0.627584047657082,general (supervised),ImageNet-22k -> 1k,no,,,,,
+imagenet_convnext_tiny,0.1,3,0.6763605713646094,0.004591732752882806,0.6975656281649346,general (supervised),ImageNet-22k -> 1k,no,,,,,
+imagenet_convnext_tiny,1.0,1,0.7300982625188077,,0.7485103739107966,general (supervised),ImageNet-22k -> 1k,no,,,,,
+rad_dino,0.01,3,0.6755071306920346,0.01811038271256313,0.6938314718237205,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)",,,,,
+rad_dino,0.1,3,0.767399710772191,0.002903441827648935,0.7951452572804133,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)",,,,,
+rad_dino,1.0,1,0.8029956340264311,,0.8342010545902614,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)",0.07289860425526651,0.06768741219075732,0.07803286407938827,0.7965907641299264,0.8092541377870297
+xrv_chex,0.01,3,0.6155011566792693,0.015133933794338108,0.6850337732741482,chest X-ray (supervised),CheXpert,no,,,,,
+xrv_chex,0.1,3,0.6766529241737841,0.006021482339890753,0.7276495246961439,chest X-ray (supervised),CheXpert,no,,,,,
+xrv_chex,1.0,1,0.7141823003954615,,0.742935328687695,chest X-ray (supervised),CheXpert,no,-0.015916444936792118,-0.023351882611229717,-0.008673687677149393,0.7048734132558703,0.7232200383448223
+xrv_mimic,0.01,3,0.591340334421674,0.014182036827512637,0.6640102926390196,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no,,,,,
+xrv_mimic,0.1,3,0.6536480235441876,0.005188076071437086,0.7008727206033546,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no,,,,,
+xrv_mimic,1.0,1,0.6925052279079356,,0.7251179487225462,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no,-0.03759393094450969,-0.044759724198216805,-0.0314720999706958,0.6837689641704336,0.7007595102501994
+"fine-tuned ConvNeXt-T (Stage A, 224 px)",1.0,3,0.8215087090315374,,0.8595344392229706,fine-tuned (all layers),ImageNet-22k init,no,,,,,
+fine-tuned ConvNeXt-T (tuned),1.0,3,0.8257018255374724,,0.8634282730946649,fine-tuned (all layers),ImageNet-22k init,no,,,,,

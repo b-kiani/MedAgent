@@ -1,0 +1,34 @@
+model,kind,n_seeds,reference,n_findings,vindr_macro_auroc,vindr_ci95_low,vindr_ci95_high,nih_test_macro_auroc,nih_ci95_low,nih_ci95_high,drop
+stageA_convnext_tiny,fine-tuned,3,any,9,0.86963,0.8643,0.87509,0.80929,0.80297,0.81476,-0.060342
+stageA_convnext_tiny,fine-tuned,3,majority,9,0.8996,0.893,0.90579,0.80929,0.80297,0.81476,-0.090303
+stageA_convnext_tiny,fine-tuned,3,unanimous,8,0.92779,0.92123,0.93426,0.81213,0.80542,0.8177,-0.11566
+stageA_densenet121,fine-tuned,3,any,9,0.85685,0.85044,0.86275,0.80465,0.79801,0.81001,-0.052197
+stageA_densenet121,fine-tuned,3,majority,9,0.88504,0.87824,0.89244,0.80465,0.79801,0.81001,-0.080382
+stageA_densenet121,fine-tuned,3,unanimous,8,0.9082,0.89983,0.91714,0.8077,0.8009,0.81344,-0.1005
+stageA_resnet50,fine-tuned,3,any,9,0.82583,0.81856,0.83319,0.78108,0.77359,0.78682,-0.044752
+stageA_resnet50,fine-tuned,3,majority,9,0.84105,0.83133,0.85102,0.78108,0.77359,0.78682,-0.05997
+stageA_resnet50,fine-tuned,3,unanimous,8,0.87063,0.85744,0.88371,0.78283,0.77511,0.78878,-0.087806
+stageA_swin_tiny,fine-tuned,3,any,9,0.85742,0.85185,0.86271,0.8004,0.79351,0.80626,-0.057015
+stageA_swin_tiny,fine-tuned,3,majority,9,0.88324,0.87648,0.88962,0.8004,0.79351,0.80626,-0.082832
+stageA_swin_tiny,fine-tuned,3,unanimous,8,0.91222,0.90414,0.92077,0.80304,0.79546,0.80893,-0.10917
+stageA_vit_base,fine-tuned,3,any,9,0.84617,0.83997,0.85214,0.79822,0.7918,0.80359,-0.047943
+stageA_vit_base,fine-tuned,3,majority,9,0.87147,0.86376,0.87913,0.79822,0.7918,0.80359,-0.07325
+stageA_vit_base,fine-tuned,3,unanimous,8,0.89875,0.8903,0.9081,0.8023,0.79558,0.80763,-0.096453
+stageA_dinov2_vitb14,fine-tuned,3,any,9,0.85169,0.84589,0.8568,0.80023,0.79364,0.80599,-0.051455
+stageA_dinov2_vitb14,fine-tuned,3,majority,9,0.87623,0.86922,0.88334,0.80023,0.79364,0.80599,-0.075995
+stageA_dinov2_vitb14,fine-tuned,3,unanimous,8,0.91027,0.90298,0.91796,0.80334,0.7966,0.80926,-0.10693
+tuned320,fine-tuned,3,any,9,0.87365,0.86799,0.87932,0.81171,0.80531,0.81696,-0.061946
+tuned320,fine-tuned,3,majority,9,0.90378,0.89675,0.91102,0.81171,0.80531,0.81696,-0.092075
+tuned320,fine-tuned,3,unanimous,8,0.93118,0.92462,0.93803,0.81451,0.80799,0.82002,-0.11667
+tuned224,fine-tuned,3,any,9,0.8641,0.85802,0.87,0.80859,0.80211,0.81375,-0.055509
+tuned224,fine-tuned,3,majority,9,0.89496,0.88848,0.90194,0.80859,0.80211,0.81375,-0.086372
+tuned224,fine-tuned,3,unanimous,8,0.9205,0.91345,0.92751,0.8111,0.80444,0.81622,-0.1094
+fm_rad_dino,frozen probe,1,any,9,0.81893,0.81154,0.82637,0.79163,0.78533,0.79747,-0.027296
+fm_rad_dino,frozen probe,1,majority,9,0.85277,0.84407,0.86186,0.79163,0.78533,0.79747,-0.061134
+fm_rad_dino,frozen probe,1,unanimous,8,0.89486,0.8861,0.9032,0.7962,0.78929,0.80198,-0.098656
+fm_imagenet_convnext_tiny,frozen probe,1,any,9,0.68314,0.67202,0.69278,0.71751,0.70997,0.72392,0.034364
+fm_imagenet_convnext_tiny,frozen probe,1,majority,9,0.70132,0.68639,0.71551,0.71751,0.70997,0.72392,0.016182
+fm_imagenet_convnext_tiny,frozen probe,1,unanimous,8,0.74132,0.72235,0.7599,0.72161,0.71336,0.72849,-0.019713
+fm_dinov2_vitb14,frozen probe,1,any,9,0.71746,0.7081,0.7266,0.7268,0.71896,0.73402,0.0093423
+fm_dinov2_vitb14,frozen probe,1,majority,9,0.73059,0.71829,0.74242,0.7268,0.71896,0.73402,-0.0037899
+fm_dinov2_vitb14,frozen probe,1,unanimous,8,0.77112,0.75796,0.78578,0.73073,0.72216,0.73812,-0.040393

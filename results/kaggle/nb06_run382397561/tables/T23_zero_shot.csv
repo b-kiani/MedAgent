@@ -1,0 +1,3 @@
+model,test_macro_auroc,iu_macro_auroc,auroc_Atelectasis,auroc_Cardiomegaly,auroc_Effusion,auroc_Infiltration,auroc_Mass,auroc_Nodule,auroc_Pneumonia,auroc_Pneumothorax,auroc_Consolidation,auroc_Edema,auroc_Emphysema,auroc_Fibrosis,auroc_Pleural_Thickening,auroc_Hernia
+clip_vitb16,0.5149,0.5155,0.5253,0.4608,0.5026,0.4621,0.5499,0.5738,0.4543,0.5543,0.4828,0.4172,0.5469,0.6133,0.5501,0.5147
+biomedclip,0.6442,0.7451,0.4854,0.7181,0.7333,0.6597,0.6957,0.6224,0.6522,0.7092,0.6555,0.771,0.6736,0.5267,0.648,0.4682

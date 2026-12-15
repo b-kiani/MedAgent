@@ -1,0 +1,5 @@
+model,set,n_cases,mapped_labels,deferral_rate,target_val_deferral,accuracy_all,accuracy_accepted,accuracy_deferred
+stage_a,NIH test,25596,Atelectasis; Cardiomegaly; Pleural Effusion; Lung Opacity; Lung Lesion; Pneumonia; Pneumothorax; Consolidation; Edema; Emphysema; Fibrosis; Hernia,0.2475,0.2,0.6564,0.668,0.6209
+stage_a,IU external,3818,Atelectasis; Cardiomegaly; Pleural Effusion; Lung Opacity; Lung Lesion; Pneumonia; Pneumothorax; Consolidation; Edema; Emphysema; Fibrosis; Hernia,0.2535,0.2,0.8228,0.8439,0.7604
+tuned320,NIH test,25596,Atelectasis; Cardiomegaly; Pleural Effusion; Lung Opacity; Lung Lesion; Pneumonia; Pneumothorax; Consolidation; Edema; Emphysema; Fibrosis; Hernia,0.2393,0.2,0.6601,0.671,0.6252
+tuned320,IU external,3818,Atelectasis; Cardiomegaly; Pleural Effusion; Lung Opacity; Lung Lesion; Pneumonia; Pneumothorax; Consolidation; Edema; Emphysema; Fibrosis; Hernia,0.237,0.2,0.8121,0.8364,0.7337

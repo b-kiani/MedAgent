@@ -1,0 +1,24 @@
+model,train_fraction,n_seeds_or_draws,test_macro_auroc,test_macro_auroc_sd,iu_macro_auroc,diff_vs_imagenet_probe,diff_ci95_low,diff_ci95_high,test_ci95_low,test_ci95_high,family,pretraining,nih_images_in_pretraining
+biomedclip,0.01,3,0.5982,0.0192,0.6639,,,,,,biomedical (vision-language),PMC-15M figure-caption pairs,not listed
+biomedclip,0.1,3,0.6018,0.0143,0.6276,,,,,,biomedical (vision-language),PMC-15M figure-caption pairs,not listed
+biomedclip,1.0,1,0.7205,,0.7581,0.0272,0.0186,0.0372,0.7129,0.7281,biomedical (vision-language),PMC-15M figure-caption pairs,not listed
+clip_vitb16,0.01,3,0.5298,0.011,0.5315,,,,,,general (vision-language),OpenAI WIT-400M web pairs,unknown
+clip_vitb16,0.1,3,0.522,0.0145,0.5285,,,,,,general (vision-language),OpenAI WIT-400M web pairs,unknown
+clip_vitb16,1.0,1,0.6801,,0.659,-0.0132,-0.0205,-0.0058,0.6721,0.6877,general (vision-language),OpenAI WIT-400M web pairs,unknown
+dinov2_vitb14,0.01,3,0.5402,0.0274,0.5602,,,,,,general (self-supervised),LVD-142M web images,unknown
+dinov2_vitb14,0.1,3,0.5451,0.0067,0.5565,,,,,,general (self-supervised),LVD-142M web images,unknown
+dinov2_vitb14,1.0,1,0.6988,,0.6927,0.0055,-0.0029,0.0143,0.6901,0.7069,general (self-supervised),LVD-142M web images,unknown
+imagenet_convnext_tiny,0.01,3,0.5367,0.014,0.5602,,,,,,general (supervised),ImageNet-22k -> 1k,no
+imagenet_convnext_tiny,0.1,3,0.5434,0.0105,0.5623,,,,,,general (supervised),ImageNet-22k -> 1k,no
+imagenet_convnext_tiny,1.0,1,0.6933,,0.6923,,,,,,general (supervised),ImageNet-22k -> 1k,no
+rad_dino,0.01,3,0.5809,0.0152,0.5824,,,,,,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)"
+rad_dino,0.1,3,0.5861,0.0274,0.5779,,,,,,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)"
+rad_dino,1.0,1,0.7888,,0.7915,0.0955,0.0873,0.1037,0.7814,0.7962,chest X-ray (self-supervised),"MIMIC-CXR, CheXpert, NIH-CXR, PadChest, BRAX","yes, all images (no labels)"
+xrv_chex,0.01,3,0.5601,0.0176,0.5942,,,,,,chest X-ray (supervised),CheXpert,no
+xrv_chex,0.1,3,0.5708,0.014,0.621,,,,,,chest X-ray (supervised),CheXpert,no
+xrv_chex,1.0,1,0.6775,,0.695,-0.0158,-0.0246,-0.0051,0.6694,0.6858,chest X-ray (supervised),CheXpert,no
+xrv_mimic,0.01,3,0.5362,0.0158,0.5909,,,,,,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no
+xrv_mimic,0.1,3,0.5435,0.0149,0.6106,,,,,,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no
+xrv_mimic,1.0,1,0.6043,,0.6296,-0.089,-0.1,-0.0773,0.596,0.6124,chest X-ray (supervised),MIMIC-CXR (CheXpert labels),no
+"fine-tuned ConvNeXt-T (Stage A, 224 px)",1.0,3,0.8215,,0.8595,,,,,,,,
+fine-tuned ConvNeXt-T (tuned),1.0,3,0.8257,,0.8634,,,,,,,,
