@@ -1,0 +1,77 @@
+# Dataset access plan for MedAgent-FM (checked 2026-12-07; re-check licenses before publication).
+# tier: kaggle_attach   -> an official or properly licensed copy already exists on Kaggle; attach as notebook input
+#       kaggle_competition -> join the competition and accept its rules yourself, then attach
+#       credentialed_local -> PhysioNet/Stanford/UKB agreement; do NOT upload to Kaggle; run on your own/institutional compute
+datasets:
+  nih_cxr14:
+    tier: kaggle_attach
+    kaggle: nih-chest-xrays/data
+    license: CC0 1.0
+    role: image pretraining/finetuning, external test for classification, bounding boxes for localization
+  iu_xray:
+    tier: kaggle_attach
+    kaggle: raddar/chest-xrays-indiana-university
+    license: CC BY-NC-ND 4.0
+    role: open image+report pairs (report generation, image-text alignment, faithfulness eval)
+  mimic_iv_demo:
+    tier: kaggle_attach
+    kaggle: montassarba/mimic-iv-clinical-database-demo-2-2
+    license: ODbL 1.0 (PhysioNet open-access demo, 100 patients)
+    role: EHR pipeline development only (too small for results)
+  brats2020:
+    tier: kaggle_attach
+    kaggle: awsaf49/brats20-dataset-training-validation
+    license: BraTS terms (CC BY 4.0 for BraTS 2021 via TCIA); uploader labels CC0 - cite BraTS papers
+    role: optional segmentation track (Dice/IoU/HD95)
+  luna16:
+    tier: kaggle_attach
+    kaggle: avc0706/luna16
+    license: LUNA16 derived from LIDC-IDRI (TCIA, CC BY 3.0)
+    role: optional CT nodule track
+  mosmeddata:
+    tier: kaggle_attach
+    kaggle: mathurinache/mosmeddata-chest-ct-scans-with-covid19
+    license: CC BY-ND (no derivatives; do not redistribute modified data)
+    role: optional CT external test
+  rsna_pneumonia:
+    tier: kaggle_competition
+    kaggle_competition: rsna-pneumonia-detection-challenge
+    license: competition rules
+    role: external test (pneumonia/opacity detection, boxes)
+  vinbigdata_cxr:
+    tier: kaggle_competition
+    kaggle_competition: vinbigdata-chest-xray-abnormalities-detection
+    license: competition rules (full VinDr-CXR is PhysioNet credentialed)
+    role: external test with radiologist boxes (localization, Grad-CAM pointing game)
+  siim_covid:
+    tier: kaggle_competition
+    kaggle_competition: siim-covid19-detection
+    license: competition rules
+    role: optional external test
+  mimic_cxr_jpg:
+    tier: credentialed_local
+    source: https://physionet.org/content/mimic-cxr-jpg/
+    license: PhysioNet Credentialed Health Data License 1.5.0
+    role: core image+report+EHR cohort (linked to MIMIC-IV by subject_id/hadm_id); EHRXQA and CareBench-style tasks
+    note: never upload to Kaggle; unofficial Kaggle copies exist and must not be used
+  mimic_iv:
+    tier: credentialed_local
+    source: https://physionet.org/content/mimiciv/
+    license: PhysioNet Credentialed Health Data License 1.5.0
+  chexpert:
+    tier: credentialed_local
+    source: https://aimi.stanford.edu/datasets/chexpert-chest-x-rays
+    license: Stanford University Dataset Research Use Agreement (no redistribution)
+    note: Kaggle re-uploads (e.g. ashery/chexpert) are not licensed redistributions
+  chexpert_plus:
+    tier: credentialed_local
+    source: https://aimi.stanford.edu/datasets/chexpert-plus
+    license: Stanford Research Use Agreement
+  vindr_cxr_full:
+    tier: credentialed_local
+    source: https://physionet.org/content/vindr-cxr/
+    license: PhysioNet Credentialed Health Data License 1.5.0
+  uk_biobank:
+    tier: credentialed_local
+    source: https://www.ukbiobank.ac.uk/
+    license: approved UKB application only; analysis inside the UKB Research Analysis Platform

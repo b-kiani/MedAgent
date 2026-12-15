@@ -1,0 +1,35 @@
+# Phase-1 experiment plan (Kaggle GPU budget ~30 h/week, 12 h max per session).
+# Stage A (image encoders, NIH CXR14, 3 seeds): 6 encoders x 3 seeds = 18 runs, ~0.5-1.5 h each at 224 px.
+# Stage B (fusion, needs paired image+report+EHR => MIMIC on local/institutional GPU): 4 fusions x 3 modality-dropout x 3 seeds = 36 runs.
+# Stage C (Bayesian HPO, Optuna TPE + median pruner) on the best Stage-A encoder: 30 trials on a 20k-image subset.
+# Stage D (agent ablations): remove each agent / tool / fusion block; evaluate on fixed test sets with DeLong + Holm.
+seeds: [13, 42, 2026]
+stage_a:
+  manifest: /kaggle/working/manifests/nih_manifest.parquet
+  encoders: [densenet121, resnet50, convnext_tiny, vit_base, swin_tiny, dinov2_vitb14]
+  img_size: 224
+  epochs: 8
+  batch_size: 64
+  lr: 3.0e-4
+  loss: weighted_bce
+  patience: 3
+stage_b:
+  fusions: [concat, gated, cross_attn, hierarchical]
+  modality_dropout: [0.0, 0.25, 0.5]
+  text_encoder: cxr_bert
+  ehr_features: [age, sex, los_days, lab_creatinine, lab_wbc, lab_hemoglobin, lab_lactate, lab_sodium, lab_potassium, lab_platelets, lab_bun]
+stage_c:
+  sampler: tpe
+  pruner: median
+  n_trials: 30
+  search_space:
+    lr: {low: 1.0e-5, high: 1.0e-3, log: true}
+    weight_decay: {low: 1.0e-6, high: 1.0e-2, log: true}
+    batch_size: [32, 64, 128]
+    img_size: [224, 320]
+    loss: [bce, weighted_bce]
+primary_metrics: [macro_auroc, macro_auprc, ece]
+statistics:
+  ci: patient-level bootstrap, 1000 resamples
+  paired_test: DeLong (AUROC), McNemar (accuracy at operating point)
+  multiplicity: Holm-Bonferroni
