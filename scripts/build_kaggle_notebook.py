@@ -16,7 +16,7 @@ FILES = sorted(p for p in (ROOT / "src").rglob("*.py") if "__pycache__" not in s
     ROOT / "scripts" / "train_image_baseline.py", ROOT / "scripts" / "run_open_experiments.py",
     ROOT / "scripts" / "reanalyze.py", ROOT / "scripts" / "run_stage_bd.py", ROOT / "scripts" / "run_hpo.py",
     ROOT / "scripts" / "run_finalize.py", ROOT / "scripts" / "run_fm_benchmark.py", ROOT / "scripts" / "run_fixes.py", ROOT / "scripts" / "run_extras.py",
-    ROOT / "scripts" / "run_external_vindr.py", ROOT / "scripts" / "run_final_fixes.py", ROOT / "scripts" / "run_revision.py",
+    ROOT / "scripts" / "run_external_vindr.py", ROOT / "scripts" / "run_final_fixes.py", ROOT / "scripts" / "run_revision.py", ROOT / "scripts" / "run_revision2.py",
     ROOT / "tests" / "test_smoke.py", ROOT / "configs" / "datasets.yaml", ROOT / "configs" / "experiments_phase1.yaml",
 ]
 
@@ -167,7 +167,7 @@ FIND_SRC = ("import os, glob, json\n"
             "!nvidia-smi --query-gpu=name,memory.total --format=csv || echo 'no GPU'\n"
             "!df -h /tmp /kaggle/working | tail -2")
 
-if WHICH in ("03", "04", "05", "06", "07", "07b", "08", "09", "09b", "10", "11"):
+if WHICH in ("03", "04", "05", "06", "07", "07b", "08", "09", "09b", "10", "11", "12"):
     write_cells = [c for c in cells if c.cell_type == "code" and c.source.startswith("import pathlib; pathlib.Path(")]
     show_figs = lambda names: code("from IPython.display import Image, display\n"
                                    f"for f in {names!r}:\n"
@@ -505,6 +505,31 @@ if WHICH == "11":
              "print(t[t.score == 'mean binary entropy'].round(4).to_string())"),
     ]
 
+if WHICH == "12":
+    FIND_FIN12 = ("fin = [os.path.dirname(h) for h in glob.glob('/kaggle/input/**/results/summary_finalize.json', recursive=True)]\n"
+                  "print('nb05:', fin)\nassert len(fin) == 1, 'attach exactly one output of MedAgent-FM 05 finalize'\nFIN = fin[0]\n"
+                  "ev = glob.glob('/kaggle/input/**/evidence_vlm.csv', recursive=True)\n"
+                  "print('Qwen evidence files:', ev or 'none attached: notebook 12 will rerun the test (internet on)')")
+    cells = [
+        md("# MedAgent-FM · 12 audit analyses\n\n"
+           "GPU T4 x2, internet on. Inputs: outputs of **MedAgent-FM 01 open experiments**, **04 HPO** and **05 finalize**, the NIH "
+           "ChestX-ray14 dataset and, if available, the output of the notebook that ran the Qwen evidence test (06 or 07). No VinDr data.\n\n"
+           "Analyses for the 20-phase audit (scripts/run_revision2.py): saliency across three training seeds (T40), per-finding "
+           "pointing hit rates (T41), deletion and insertion curves (T42), the paired Qwen evidence test (T43), white-box PGD "
+           "against the deployed ensemble with deferral (T44) and NIH test subgroups (T45). Research code; not for clinical use."),
+        code(FIND_SRC + "\n" + FIND_TUNED + "\n" + FIND_FIN12),
+        md("## 1 · Write the package"),
+    ] + write_cells + [
+        code("%cd /kaggle/working/medagent-fm\n!python -m pytest tests -q"),
+        md("## 2 · Run (about 1.5-2.5 h: saliency across seeds and PGD on one GPU, deletion curves on the other, then the tables)"),
+        code("!python scripts/run_revision2.py --src {SRC} --tuned {TUNED} --finalized {FIN} --out /kaggle/working/results"),
+        md("## 3 · Results"),
+        code("s = json.load(open('/kaggle/working/results/summary_revision2.json'))\n"
+             "print(json.dumps({k: v for k, v in s.items() if k not in ('pre_specified',)}, indent=1, default=str)[:4000])"),
+        show_tabs(["T40_saliency_seed_variability.csv", "T42_deletion_insertion.csv", "T43_evidence_paired.csv",
+                   "T44_adversarial_pgd.csv", "T45_nih_subgroups.csv"]),
+    ]
+
 nb = nbf.v4.new_notebook(cells=cells, metadata={
     "kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
     "language_info": {"name": "python"},
@@ -514,7 +539,8 @@ out = ROOT / "notebooks" / {"01": "01_medagent_fm_open_experiments.ipynb", "02":
                              "05": "05_medagent_fm_finalize.ipynb", "06": "06_medagent_fm_foundation_models.ipynb",
                              "07": "07_medagent_fm_fixes.ipynb", "07b": "07b_medagent_fm_conformal_cpu.ipynb",
                              "08": "08_medagent_fm_extras.ipynb", "09": "09_medagent_fm_external_vindr.ipynb", "09b": "09b_medagent_fm_vindr_more_encoders.ipynb",
-                             "10": "10_medagent_fm_final_fixes.ipynb", "11": "11_medagent_fm_revision.ipynb"}.get(
+                             "10": "10_medagent_fm_final_fixes.ipynb", "11": "11_medagent_fm_revision.ipynb",
+                             "12": "12_medagent_fm_audit.ipynb"}.get(
     WHICH, "00_medagent_fm_kaggle_setup.ipynb")
 nbf.write(nb, out)
 print("wrote", out, len(cells), "cells")
