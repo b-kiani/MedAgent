@@ -16,7 +16,7 @@ FILES = sorted(p for p in (ROOT / "src").rglob("*.py") if "__pycache__" not in s
     ROOT / "scripts" / "train_image_baseline.py", ROOT / "scripts" / "run_open_experiments.py",
     ROOT / "scripts" / "reanalyze.py", ROOT / "scripts" / "run_stage_bd.py", ROOT / "scripts" / "run_hpo.py",
     ROOT / "scripts" / "run_finalize.py", ROOT / "scripts" / "run_fm_benchmark.py", ROOT / "scripts" / "run_fixes.py", ROOT / "scripts" / "run_extras.py",
-    ROOT / "scripts" / "run_external_vindr.py", ROOT / "scripts" / "run_final_fixes.py",
+    ROOT / "scripts" / "run_external_vindr.py", ROOT / "scripts" / "run_final_fixes.py", ROOT / "scripts" / "run_revision.py",
     ROOT / "tests" / "test_smoke.py", ROOT / "configs" / "datasets.yaml", ROOT / "configs" / "experiments_phase1.yaml",
 ]
 
@@ -167,7 +167,7 @@ FIND_SRC = ("import os, glob, json\n"
             "!nvidia-smi --query-gpu=name,memory.total --format=csv || echo 'no GPU'\n"
             "!df -h /tmp /kaggle/working | tail -2")
 
-if WHICH in ("03", "04", "05", "06", "07", "07b", "08", "09", "09b", "10"):
+if WHICH in ("03", "04", "05", "06", "07", "07b", "08", "09", "09b", "10", "11"):
     write_cells = [c for c in cells if c.cell_type == "code" and c.source.startswith("import pathlib; pathlib.Path(")]
     show_figs = lambda names: code("from IPython.display import Image, display\n"
                                    f"for f in {names!r}:\n"
@@ -387,7 +387,7 @@ if WHICH == "08":
              "    print(f); display(Image(p, width=760)) if os.path.exists(p) else print('(missing)')"),
     ]
 
-if WHICH in ("09", "09b", "10"):
+if WHICH in ("09", "09b", "10", "11"):
     EXTRA09 = ("" if WHICH == "09" else
                " --fms biomedclip clip_vitb16 xrv_chex xrv_mimic imagenet_convnext_tiny --skip-xai --skip-t27c-rerun "
                "--sup-groups tuned320 stageA_convnext_tiny")
@@ -474,6 +474,37 @@ if WHICH == "10":
                    "T31_vindr_age_casemix.csv", "T31b_vindr_age_per_finding.csv"]),
     ]
 
+if WHICH == "11":
+    cells = [
+        md("# MedAgent-FM · 11 revision analyses\n\n"
+           "GPU T4 x2, internet on. Inputs: outputs of **MedAgent-FM 01 open experiments**, **04 HPO** and **05 finalize**, "
+           "the NIH ChestX-ray14 and IU X-ray datasets, and the competition **VinBigData Chest X-ray Abnormalities Detection** "
+           "(its rules accepted by the account owner).\n\n"
+           "Analyses requested by two pre-submission reviews (scripts/run_revision.py): operating points at the frozen NIH thresholds "
+           "on NIH, IU and VinDr (T33); calibration slopes (T34); VinDr reference standards on one finding set (T35); reader agreement "
+           "and counts (T36); the VinDr age gap with a CI (T37); deferral with pre-specified targets, one image per patient and "
+           "missed critical findings (T38); split counts for notebook 09's T29a; saliency statistics with Holm and cluster-bootstrap "
+           "intervals, occlusion ties and a position baseline (T39); and four NIH example radiographs through the pipeline.\n\n"
+           "Competition rules: non-commercial research use, no redistribution. Decoded VinDr images, per-image labels and "
+           "predictions stay in /tmp; only aggregate tables leave the run. NIH ChestX-ray14 is public. Research code; not for clinical use."),
+        code(FIND_SRC + "\n" + FIND_TUNED + "\n" + FIND_FIN),
+        code("!pip install -q pydicom pylibjpeg pylibjpeg-libjpeg pylibjpeg-openjpeg 2>&1 | tail -2\n"
+             "import pydicom; print('pydicom', pydicom.__version__)"),
+        md("## 1 · Write the package"),
+    ] + write_cells + [
+        code("%cd /kaggle/working/medagent-fm\n!python -m pytest tests -q"),
+        md("## 2 · Run (about 1.5-2.5 h: the CPU decodes the 15,000 DICOMs while the GPUs wait, then VinDr inference, saliency "
+           "maps on VinDr and the NIH examples, then the CPU analyses)"),
+        code("!python scripts/run_revision.py --src {SRC} --tuned {TUNED} --finalized {FIN} --vindr-root {VD} --out /kaggle/working/results"),
+        md("## 3 · Results"),
+        code("s = json.load(open('/kaggle/working/results/summary_revision.json'))\n"
+             "print(json.dumps({k: v for k, v in s.items() if k not in ('pre_specified',)}, indent=1, default=str)[:4000])"),
+        show_tabs(["T33_frozen_threshold_operating_points.csv", "T35_vindr_reference_common_findings.csv", "T36_reader_agreement_counts.csv",
+                   "T37_vindr_age_gap.csv", "T29a_counts.csv", "T39_saliency_statistics.csv"]),
+        code("import pandas as pd\nt = pd.read_csv('/kaggle/working/results/tables/T38_deferral_fixed_targets.csv')\n"
+             "print(t[t.score == 'mean binary entropy'].round(4).to_string())"),
+    ]
+
 nb = nbf.v4.new_notebook(cells=cells, metadata={
     "kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"},
     "language_info": {"name": "python"},
@@ -483,7 +514,7 @@ out = ROOT / "notebooks" / {"01": "01_medagent_fm_open_experiments.ipynb", "02":
                              "05": "05_medagent_fm_finalize.ipynb", "06": "06_medagent_fm_foundation_models.ipynb",
                              "07": "07_medagent_fm_fixes.ipynb", "07b": "07b_medagent_fm_conformal_cpu.ipynb",
                              "08": "08_medagent_fm_extras.ipynb", "09": "09_medagent_fm_external_vindr.ipynb", "09b": "09b_medagent_fm_vindr_more_encoders.ipynb",
-                             "10": "10_medagent_fm_final_fixes.ipynb"}.get(
+                             "10": "10_medagent_fm_final_fixes.ipynb", "11": "11_medagent_fm_revision.ipynb"}.get(
     WHICH, "00_medagent_fm_kaggle_setup.ipynb")
 nbf.write(nb, out)
 print("wrote", out, len(cells), "cells")
